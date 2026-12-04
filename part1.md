@@ -7,7 +7,7 @@
 - Share your whole screen and talk through what you're doing.
 - If something isn't specified, either ask or make the call, say it out loud, and write it down.
 - This is part 1. Tell me when you'd ship it and I'll send the next part.  There are at least 2 parts.
-- I'm watching two things: how you direct the AI, and how you know the result is right.
+- I'm looking for three things: how well you understand the problem, how you direct the AI, and how you verify the results.
 - We have about 40 minutes total today.
 
 # Part 1
